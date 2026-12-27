@@ -28,19 +28,20 @@ Rules:
 
 To measure: inside height of each drawer (confirms the drill and sander fit drawer 5).
 
-## 2. 3D printer base: Yukon 46 in. 9-drawer (probable choice)
+## 2. 3D printer base: Yukon 46 in. 9-drawer (built, in the alcove)
 
-About 46 in. W x 18.25 in. D x 37 in. H on casters. Casters to be replaced with feet so it does not rack.
+About 46 in. W x 18.25 in. D x 37 in. H on casters (listing figures, not measured). Casters to be replaced with feet so it does not rack. Built and standing at the left side of the alcove as of 2026-12-27; see `photos/IMG_0226.jpeg`.
 
-| Drawers | Theme | Contents |
+Drawer layout, from the photo: one full-width drawer on top, then two columns of four (three shallow over one deep).
+
+| Drawer | Theme | Contents |
 |---|---|---|
-| Wide top | Print removal and finishing | Scraper, flush cutters, deburring tool, tweezers, sandpaper |
-| Upper small | Printer spares | Nozzles, hotend, belts, build surfaces (if they fit) |
-| Middle small | Maintenance | Hex keys, lubricant, brush, small bottle of IPA |
-| Middle small | Print hardware | Heat-set inserts, M2/M2.5/M3 screws, standoffs, magnets |
-| Large bottom | Filament | Sealed bins with desiccant |
-
-Leave unused drawers empty for growth. Drawer layout differs between sources; match themes to the real drawers.
+| Full-width top | Print removal and finishing | Scraper, flush cutters, deburring tool, tweezers, sandpaper |
+| Left shallow 1 | Printer spares | Nozzles, hotend, belts, build surfaces (if they fit) |
+| Left shallow 2 | Maintenance | Hex keys, lubricant, brush, small bottle of IPA |
+| Right shallow 1 | Print hardware | Heat-set inserts, M2/M2.5/M3 screws, standoffs, magnets |
+| Left and right deep | Filament | Sealed bins with desiccant |
+| Left shallow 3, right shallow 2 and 3 | Empty | Growth |
 
 ### Printer fit: Bambu P2S with AMS 2 Pro
 
@@ -59,5 +60,9 @@ Placement:
 Filament: if the bottom drawer is too shallow for bins, store spools flat in sealed bags.
 
 Open checks:
-- **Feet:** leveling feet, matched to the caster mounting holes and rated above the loaded weight.
+- **Feet:** leveling feet, matched to the caster mounting holes and rated above the loaded weight. Cabinet is built and too jiggly on casters (2026-12-27).
+  - Candidate: ICON Large Storage Solid Feet Set, 4-pack (Harbor Freight 58701). Adjustable from 6 in. to 8-1/4 in. Sold for ICON roll cabs; fit on this cabinet is not confirmed.
+  - Before buying: pull one caster and measure hole spacing (both directions), bolt diameter and thread, and floor-to-cabinet-bottom height. Compare against the feet in store.
+  - Fallback if the pattern does not match: an adapter plate drilled to both patterns, or threaded-stud leveling feet on flat bar.
 - **Height:** working height changes when the casters come off.
+- **Overhead clearance:** a unit hangs from the alcove ceiling above the left end of the cabinet. It is a drywall lift and is not staying (2026-12-27). Until it is gone, the gap under it is close to the 37.4 in. needed, so stand the printer at the right end.

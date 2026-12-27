@@ -25,7 +25,7 @@
     "open_wall": "south",
     "open_wall_length_ft": 30,
     "exterior_wall": "north",
-    "_notes": "30ft wide x 15ft deep = 450 sq ft main. Long walls are horizontal. Open edge is south (30' long). Back wall is north (30' long, exterior)."
+    "_notes": "30ft wide x 15ft deep = 450 sq ft main. Long walls are horizontal. Back wall is north (30' long, exterior). OUT OF DATE: open_wall south is wrong; the south side is and will stay a solid wall (user, 2026-12-27). Fields kept because the renderer and zones still use them. See as_built."
   },
 
   "bump_out": {
@@ -42,7 +42,7 @@
     "area_sqft": 32,
     "extends_outward": true,
     "total_room_sqft": 482,
-    "_notes": "8ft wide x 4ft deep bump-out extending north beyond back wall. Opens from right 8' of back wall. Fume/finishing zone."
+    "_notes": "8ft wide x 4ft deep bump-out extending north beyond back wall. Position NOT as built: photos (2026-12-27) show a wall section, an outside corner and more room east of the alcove. Now the 3D printer alcove; no volatile work there (decided 2026-12-25). See as_built."
   },
 
   "circulation": {
@@ -148,7 +148,7 @@
       "_notes": "Front right (SE corner) - one-way flow terminus, easy access to open wall for shipping"
     },
     "zone_fume": {
-      "name": "Fume / Finishing (Bump-Out)",
+      "name": "Printer Alcove (Bump-Out)",
       "x_start": 264,
       "x_end": 360,
       "y_start": 180,
@@ -156,14 +156,14 @@
       "width": 96,
       "depth": 48,
       "area_sqft": 32,
-      "category": "dirty_fume",
+      "category": "clean",
       "in_bump_out": true,
       "vent_penetration": {
         "wall": "north",
         "x_center": 312,
         "y": 228
       },
-      "_notes": "8x4 bump-out on back wall right side. Coatings, adhesives, resins. Dedicated exhaust to exterior. NO open flame."
+      "_notes": "8x4 bump-out on back wall right side. Originally fume/finishing. As of 2026-12-25 it is the 3D printer alcove with no volatile work; finishing location is decided case by case. Key zone_fume kept so existing references still resolve. vent_penetration is left over from the fume design and is not planned for the printer alcove. No volatile materials, no open flame, no upper cabinets."
     },
     "zone_cabinetry": {
       "name": "Back Wall Cabinetry",
@@ -252,7 +252,7 @@
       "width": 36,
       "depth": 24,
       "height": 48,
-      "_notes": "Enclosure with filament storage"
+      "_notes": "Enclosure with filament storage. As built (2026-12-27): the printer base is the Yukon 46 in 9-drawer cabinet in the alcove; see station_inventory.csv and TOOL_STORAGE.md. Dimensions here are the original placeholder."
     },
     "cricut_station": {
       "width": 36,
@@ -334,6 +334,53 @@
 
   "_assumed_measurements": [
     "ceiling_height: 96 in (8 ft)",
-    "All station dimensions are reasonable defaults - verify before build"
-  ]
+    "All station dimensions are reasonable defaults - verify before build",
+    "room outline: modeled as 30x15 rectangle + bump-out; photos show more connected spaces (see as_built)",
+    "open_wall south: photos show a solid south wall (see as_built)",
+    "bump_out x position: photos show the alcove is not flush with the east wall",
+    "bump_out width: 96 in here vs 126 in in parametric/CLAUDE.md; photos cannot separate the two, unmeasured"
+  ],
+
+  "as_built": {
+    "_meta": {
+      "source": "photos/IMG_0226..0232 (2026-12-26, 2026-12-27), indexed in photos/INDEX.md",
+      "detail": "AS_BUILT.md",
+      "status": "Qualitative only. Nothing here is measured. No dimension elsewhere in this file was changed from the photos.",
+      "compass": "Assumes the alcove is on the north wall, as the model does"
+    },
+    "observed": {
+      "alcove": "Recess in north wall with header across the opening. Holds the Yukon 9-drawer cabinet (on casters). Beige walls.",
+      "alcove_hanging_unit": "Black cylindrical unit hangs from the alcove ceiling over the left end of the cabinet. Per the user (2026-12-27) it is a drywall lift and is not staying.",
+      "wall_east_of_alcove": "Flat wall section with a workbench and the US General cart, ending at an outside corner",
+      "east_end": "Room continues east past the outside corner. Trimmed doorway in the east end wall with a refrigerator beside it. KEEP CLEAR (user, 2026-12-27). Two rough-framed openings in the south wall will become doors: first to a bathroom, second to Melissa's plant room.",
+      "slider_nook": "Nook north of the east end with shelves and a sliding glass door to the pool. NOT part of the craft room (user, 2026-12-27).",
+      "south_wall": "Solid painted wall; stays solid (user, 2026-12-27). The open south edge in the design is out of date.",
+      "south_leg": "Narrower leg running south from the west end of the main room, with a lower ceiling. Part of the craft room (user, 2026-12-27).",
+      "ceiling": "Textured, recessed lights, round supply registers, several open boxes with hanging wires, boxed soffit at the east end on the south side",
+      "floor": "Grey, possibly painted concrete; dark patch where the south leg meets the main room",
+      "outlets": "3-4 plates in the alcove, 2 plus 1 low on the outside corner, 1 near the west end of the north wall, 1 in the slider nook"
+    },
+    "inferred": {
+      "alcove_width": "Roughly 8 to 10.5 ft. The 46 in cabinet spans a little under half the back wall in IMG_0226 but stands in front of it; the photo cannot separate 96 in from 126 in.",
+      "hanging_unit_above_cabinet_top": "Temporary; no longer a clearance concern once removed",
+      "printer_clearance_needed_in": 37.4
+    },
+    "model_conflicts": [
+      "bump_out.x_start/x_end: alcove is not at the east end of the north wall",
+      "room.open_wall: south side is a wall with openings, not an open edge",
+      "room outline: south leg (craft room) and east end (keep-clear circulation) are not modeled; slider nook is outside the craft room",
+      "room.ceiling_height: not uniform (soffit, lower leg ceiling)",
+      "finishing stations (dirty_vent_table and the Dirty_Fume rows in station_inventory.csv) have no zone now that the alcove is the printer bay; hvac and the flow render still route fumes through the bump-out",
+      "no exterior door modeled; a sliding glass door to the pool exists in the adjacent nook, outside the craft room"
+    ],
+    "to_measure": [
+      "alcove width, depth, ceiling height, header height",
+      "north wall lengths west and east of the alcove; room depth",
+      "east end length and width past the outside corner",
+      "south leg width, length, ceiling height",
+      "main ceiling height; soffit drop and footprint",
+      "rough openings and east doorway sizes",
+      "outlet and switch positions and circuits"
+    ]
+  }
 }

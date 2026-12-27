@@ -4,7 +4,8 @@
 Build a parametric CAD model (and supporting docs) for a home craft room that functions like a small research lab + maker studio:
 - Clean-first craft/electronics zone for Melissa
 - Dusty woodworking/CNC zone for Tom
-- Dirty/fume zone for finishing/adhesives (NO open flame)
+- 3D printer alcove in the bump-out (no volatile materials there)
+- Finishing/adhesive work located case by case (NO open flame)
 - Shared circulation + receiving/pack/ship workflow
 - Supports full Greenland kayak construction with a long clear lane
 
@@ -16,7 +17,8 @@ Primary success criteria:
 
 ## 1) Absolute Decisions (Non-Negotiables)
 - NO wood stove or any open-flame centerpiece in the shop (dust + solvents + fire risk).
-- Dirty/Fume bump-out table is for ventilated dirty work ONLY; no hot metalwork, no open flame.
+- The bump-out is the 3D printer alcove (decided 2026-12-25): no volatile materials (coatings, solvents, resins), no hot metalwork, no open flame, and no upper cabinets there.
+- Finishing has no fixed zone; its location is decided case by case. Wherever it happens: ventilated, no hot metalwork, no open flame.
 - Maintain a main workflow spine with ≥ 42 in (1067 mm) aisles where possible.
 - Keep a soft dust barrier between clean and dusty zones (curtain/partition + airflow strategy).
 - One-way material flow is a design constraint, not a suggestion.
@@ -28,7 +30,7 @@ Core stations:
 - Melissa’s primary phenolic-topped assembly/precision bench (“Melissa’s workbench”)
 - Adjacent computer/desktop station for design/pattern work/machine control
 - Electronics & soldering bench (microscope, rework; fume extraction)
-- 3D printing enclosure + filament storage
+- 3D printing: see Printer Alcove below
 - Cricut / 2D CAM station
 - Clean material + notion storage: flat files, roll bays, drawers, enclosed cabinetry
 - Wall-mounted TV reference display
@@ -45,8 +47,15 @@ Core stations:
 - Sanding / downdraft table
 - Dust collector + filtration closet
 
-### Dirty / Fume Zone (Right-Top / Bump-Out)
-Purpose: coatings, adhesives, resins, fumes — controllable ventilation and containment.
+### Printer Alcove (Bump-Out)
+Purpose: 3D printing and filament storage. No volatile materials, no upper cabinets.
+Core stations:
+- Yukon 46 in. 9-drawer cabinet as the printer base (casters to be replaced with feet)
+- Bambu P2S with AMS 2 Pro on top
+- Filament and printer spares in the drawers (see /TOOL_STORAGE.md)
+
+### Dirty / Fume Work (No Fixed Zone)
+Purpose: coatings, adhesives, resins, fumes. Formerly assigned to the bump-out; now located case by case. The stations below are unplaced.
 Core stations:
 - Dedicated dirty/vent table (no open flame; no hot metalwork)
 - Finishing & coating area (spray/brush/wipe workflows)
@@ -54,7 +63,7 @@ Core stations:
 - Adhesives/resins/paints storage (safe, enclosed)
 
 ### Shared / Circulation
-- Open south-wall receiving & pack/ship bench
+- Receiving & pack/ship bench (location open: the south side is a solid wall and stays one, so the original open south-wall plan is out of date; see /AS_BUILT.md)
 - Project parking (carts/pallets)
 - Long-assembly / lofting clear lane for kayaks (target 20–23 ft / 6–7 m clear run)
 - Maintain intuitive “reset to clean” behavior: nothing blocks aisles; parking zones are explicit.
@@ -89,8 +98,11 @@ Dusty:
 - SandingTable_Downdraft
 - DustCollector_Closet_Filtering
 
-Dirty/Fume:
-- DirtyVentTable_BumpOut
+Printer alcove (bump-out):
+- PrinterBay_3DPrint_Enclosure (Yukon cabinet; listed under Clean in the inventory)
+
+Dirty/Fume (unplaced):
+- DirtyVentTable_BumpOut (name kept for continuity; no longer in the bump-out)
 - FinishingArea_Coatings
 - CuringRacks_Drying
 - ChemStorage_AdhesivesResinsPaints
@@ -142,7 +154,7 @@ Stations (examples; expand as measured/selected):
 - Clean zone must be upwind/isolated from dusty zone (partition + airflow plan).
 - Sheet goods receiving adjacent to breakdown table.
 - Breakdown adjacent to CNC bay.
-- Finishing/dirty zone separated from clean zone; dedicated ventilation assumed.
+- Finishing/dirty work kept away from the clean zone and the printer alcove; ventilation required wherever it is done.
 - Pack/ship bench positioned to support one-way flow and quick “reset.”
 - Kayak lane must remain clear (no permanent station encroachment).
 
@@ -152,7 +164,8 @@ Stations (examples; expand as measured/selected):
 - Provide “landing zones” at each station for tools-in-use and quick cleanup.
 
 ## 8) Known Constraints / Notes
-- Concrete bump-out area (48 in × 126 in) is suitable for dirty work with ventilation, not flame/hot metalwork.
+- Bump-out (alcove) is the 3D printer alcove. Its size is unmeasured: 48 in × 126 in here, 48 in × 96 in in parameters.json. See /AS_BUILT.md.
+- The room as built differs from the modeled outline. See /AS_BUILT.md before placing anything. Decided 2026-12-27: the south leg at the west end is part of the craft room; the east end past the alcove wall (refrigerator, doorways to the bathroom and Melissa's plant room) must be kept clear; the sliding-door nook to the pool is not part of the craft room; the south wall stays solid.
 - Separate CNC station and sheet breakdown station (do not combine into one surface by default).
 - Breakdown station top is phenolic with T-track + bench dogs optimized for track saw use.
 
